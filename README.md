@@ -1,6 +1,6 @@
 # ADB QR
 
-Pair HP Android ke ADB wireless **cuma dengan scan QR** — tanpa ketik port pairing manual, tanpa install Python, tanpa install platform-tools.
+Pair HP Android ke ADB wireless lewat **scan QR** — tanpa install Python, tanpa install platform-tools. IP dan port terdeteksi otomatis bila tersedia; kalau tidak, cukup ketik sekali lalu aplikasi menyimpannya untuk sesi berikutnya.
 
 ![Windows 64-bit](https://img.shields.io/badge/Windows-64--bit-blue)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green)
@@ -21,7 +21,7 @@ Selesai — jendela akan menampilkan `adb devices` dengan status `device`.
 ### Catatan penting
 - PC dan HP **harus satu WiFi** (hindari hotspot yang mengisolasi perangkat).
 - `adb.exe` sudah ikut terpasang — **tidak perlu install platform-tools**.
-- IP & port disimpan otomatis di `%APPDATA%\ADB QR\config.json`. Kalau HP ganti IP / port berubah setelah restart, pilih IP baru atau klik *Refresh IP*.
+- IP & port disimpan otomatis di `%APPDATA%\ADB QR\config.json`. **Pemakaian pertama** (atau kalau mDNS HP mati / config belum ada) aplikasi akan meminta port pairing & port koneksi — cukup sekali. Kalau HP ganti IP / port berubah setelah restart, pilih IP baru atau klik *Refresh IP*.
 - Port **pairing** (dari QR) beda dengan port **koneksi** (baris *IP address & Port*). Jangan tertukar.
 
 ### Troubleshooting

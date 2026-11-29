@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.spec
+build/
+dist/
+
+# Binary hasil build (di-release lewat GitHub Releases, bukan di-commit)
+*.exe
+*.dll
+
+# File verifikasi sementara
+*.png
+*.html
+*.log
+
+# Catatan: app.ico tetap di-commit (dibutuhkan PyInstaller & Inno Setup)
+!app.ico

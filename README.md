@@ -7,7 +7,7 @@ Pair HP Android ke ADB wireless lewat **scan QR** — tanpa install Python, tanp
 
 ## Untuk Pengguna
 
-1. Download **`ADB QR Setup.exe`** dari tab [Releases](../../releases), lalu jalankan (next → next → install).
+1. Download **`ADB QR Setup.exe`** dari [rilis terbaru v1.0.1](../../releases/latest), lalu jalankan (next → next → install). Kalau ikon di desktop masih buram, install ulang dari v1.0.1 untuk mengganti shortcut lama.
 2. Di HP: **Settings → Developer options → Wireless debugging = ON**.
    (Belum ada Developer options? Tap **Build number** 7× di About phone.)
 3. Biarkan menu Wireless debugging tetap terbuka.

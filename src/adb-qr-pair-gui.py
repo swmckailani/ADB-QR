@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""GUI ADB Connect — klik tombol, QR tampil di jendela, HP tinggal scan."""
+"""GUI ADB QR — klik tombol, QR tampil di jendela, HP tinggal scan."""
 
 import json
 import os
@@ -27,7 +27,7 @@ def app_dir():
 
 # Config disimpan di %APPDATA% supaya tidak perlu diedit manual oleh user.
 CONFIG_DIR = os.path.join(
-    os.environ.get("APPDATA", os.path.expanduser("~")), "ADB Connect"
+    os.environ.get("APPDATA", os.path.expanduser("~")), "ADB QR"
 )
 CONFIG = os.path.join(CONFIG_DIR, "config.json")
 
@@ -117,7 +117,7 @@ def detect_ips():
 class App:
     def __init__(self, root):
         self.root = root
-        self.root.title("ADB Connect")
+        self.root.title("ADB QR")
         self.root.geometry("360x560")
         self.root.resizable(False, False)
 
@@ -132,7 +132,7 @@ class App:
         frm = ttk.Frame(root, padding=14)
         frm.pack(fill="both", expand=True)
 
-        ttk.Label(frm, text="ADB Connect", font=("Segoe UI", 16, "bold")).pack()
+        ttk.Label(frm, text="ADB QR", font=("Segoe UI", 16, "bold")).pack()
         ttk.Label(
             frm,
             text="HP: Developer options > Wireless debugging > Pair device with QR code",
@@ -354,7 +354,7 @@ class App:
                     self.say(msg)
                 elif kind == "error":
                     self.say("ERROR: " + msg)
-                    messagebox.showerror("ADB Connect", msg)
+                    messagebox.showerror("ADB QR", msg)
                     self.finish()
                 elif kind == "pair_ready":
                     pass  # sinyal internal: dialog port sudah dijawab
